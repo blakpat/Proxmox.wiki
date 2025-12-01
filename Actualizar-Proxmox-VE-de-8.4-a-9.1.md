@@ -194,8 +194,7 @@ reboot
 
 **📅 Última actualización:** 2025-12-01  
 **✍️ Autor:** Guía de Actualización Proxmox VE  
-**📖 Basada en:** [[Documentación Oficial de Proxmox](https://pve.proxmox.com/wiki/Upgrade_from_8_to_9)](https://pve.proxmox.com/wiki/Upgrade_from_8_to_9)
+**📖 Basada en:** [[Documentación Oficial de Proxmox](https://pve.proxmox.com/wiki/Upgrade_from_8_to_9)]
 
-[[⬆️ Volver arriba](https://claude.ai/chat/eeb7b619-f6fd-44b2-a444-989203bf9601#gu%C3%ADa-actualizar-proxmox-ve-de-84-a-91)](#guía-actualizar-proxmox-ve-de-84-a-91) | [[📖 Índice principal](https://claude.ai/README.md)](../README.md)
 
 </div>
